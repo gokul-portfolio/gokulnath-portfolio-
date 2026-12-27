@@ -28,7 +28,7 @@
           "Architecting Scalable",
           "Enterprise & AI Systems"
         ],
-        "description": "Full-Stack Software Engineer with 2+ years of experience delivering 30+ real-world projects and M.Sc. Computer Science (8.5 CGPA). Currently building Enterprise ERP, CRM, RBAC, and IoT platforms at Kaizen Infinities—and previously engineered responsive web and e-commerce platforms at Cloud Dreams—using React.js, Next.js, TypeScript, Node.js, PostgreSQL, and Prisma ORM.",
+        "description": "Full-Stack Software Engineer with 2+ years of experience delivering 30+ real-world projects and M.Sc. Computer Science (8.34 CGPA). Currently building Enterprise ERP, CRM, RBAC, and IoT platforms at Kaizen Infinities—and previously engineered responsive web and e-commerce platforms at Cloud Dreams—using React.js, Next.js, TypeScript, Node.js, PostgreSQL, and Prisma ORM.",
         "highlights": [
           {
             "order": 1,
@@ -298,8 +298,16 @@
           "Explore Our Best Recently",
           "Completed Projects"
         ],
-        "initialCount": 4,
+        "initialCount": 6,
         "stepCount": 2,
+        "featuredSlugs": [
+          "sunsea-erp",
+          "noble-commerce",
+          "5k-car-care",
+          "thef-studio",
+          "1step2step-child-care",
+          "finledger-erp"
+        ],
         "lessLabel": "− Less",
         "moreLabel": "+ More",
         "viewAllCta": {

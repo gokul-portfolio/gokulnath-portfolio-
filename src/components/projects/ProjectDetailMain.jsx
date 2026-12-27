@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo } from "react";
+import React, { useCallback, useEffect, useMemo, useRef } from "react";
 import { useParams } from "next/navigation";
 import {
   FaHtml5,
@@ -18,7 +18,22 @@ import {
   FaRegStickyNote,
   FaDatabase,
   FaFigma,
+  FaShieldAlt,
+  FaDocker,
 } from "react-icons/fa";
+import {
+  SiNextdotjs,
+  SiTypescript,
+  SiTailwindcss,
+  SiPostgresql,
+  SiPrisma,
+  SiRedis,
+  SiZod,
+  SiCloudinary,
+  SiReacthookform,
+  SiRedux,
+  SiGooglegemini,
+} from "react-icons/si";
 import { BsCaretRightFill } from "react-icons/bs";
 import { HiArrowRight } from "react-icons/hi";
 import projectsContent from "../../content/projects.json";
@@ -28,14 +43,36 @@ import { sortByOrder } from "../../utils/contentHelpers";
 
 const techIcons = {
   HTML: <FaHtml5 />,
+  HTML5: <FaHtml5 />,
   CSS: <FaCss3Alt />,
+  CSS3: <FaCss3Alt />,
   PHP: <FaPhp />,
   JavaScript: <FaJsSquare />,
   Bootstrap: <FaBootstrap />,
+  "Bootstrap 5": <FaBootstrap />,
+  "Technical SEO": <FaSearch />,
   React: <FaReact />,
   "React.js": <FaReact />,
+  "Next.js": <SiNextdotjs />,
+  TypeScript: <SiTypescript />,
+  "Tailwind CSS": <SiTailwindcss />,
   "Node.js": <FaNodeJs />,
   "Express.js": <FaServer />,
+  PostgreSQL: <SiPostgresql />,
+  "Prisma ORM": <SiPrisma />,
+  "JWT Auth": <FaShieldAlt />,
+  "RBAC Security": <FaShieldAlt />,
+  Redis: <SiRedis />,
+  Zod: <SiZod />,
+  Cloudinary: <SiCloudinary />,
+  "React Hook Form": <SiReacthookform />,
+  "TanStack Table": <FaDatabase />,
+  "Redux Toolkit": <SiRedux />,
+  "Google Gemini API": <SiGooglegemini />,
+  "Tesseract OCR": <FaSearch />,
+  Docker: <FaDocker />,
+  Recharts: <FaChartLine />,
+  PDFKit: <FaRegStickyNote />,
   MongoDB: <FaDatabase />,
   MySQL: <FaDatabase />,
   Figma: <FaFigma />,
@@ -49,9 +86,45 @@ const techIcons = {
 
 const ProjectDetailMain = ({ project: projectProp }) => {
   const { slug } = useParams();
+  const leftBoxRef = useRef(null);
+  const rightBoxRef = useRef(null);
   const orderedProjects = useMemo(() => sortByOrder(projectsContent.items), []);
   const project = projectProp ?? orderedProjects.find((item) => item.slug === slug);
   const detailCopy = projectsContent.detail;
+
+  const updateStickyOffset = useCallback(() => {
+    if (typeof window === "undefined") return;
+    const vh = window.innerHeight;
+
+    if (leftBoxRef.current) {
+      const leftH = leftBoxRef.current.offsetHeight;
+      const leftTop = Math.min(108, vh - leftH - 24);
+      leftBoxRef.current.style.setProperty("--sticky-top", `${Math.round(leftTop)}px`);
+    }
+
+    if (rightBoxRef.current) {
+      const rightH = rightBoxRef.current.offsetHeight;
+      const rightTop = Math.min(108, vh - rightH - 24);
+      rightBoxRef.current.style.setProperty("--sticky-right-top", `${Math.round(rightTop)}px`);
+    }
+  }, []);
+
+  useEffect(() => {
+    updateStickyOffset();
+    window.addEventListener("resize", updateStickyOffset, { passive: true });
+
+    let ro;
+    if (typeof ResizeObserver !== "undefined") {
+      ro = new ResizeObserver(updateStickyOffset);
+      if (leftBoxRef.current) ro.observe(leftBoxRef.current);
+      if (rightBoxRef.current) ro.observe(rightBoxRef.current);
+    }
+
+    return () => {
+      window.removeEventListener("resize", updateStickyOffset);
+      if (ro) ro.disconnect();
+    };
+  }, [updateStickyOffset, project?.slug]);
 
   if (!project) {
     return (
@@ -71,20 +144,21 @@ const ProjectDetailMain = ({ project: projectProp }) => {
     <section>
       <div className="project-detail">
         <div className="container-fluid">
-          <div className="row align-items-start">
+          <div className="row">
             <div className="col-lg-5 col-md-5 mt-3">
-              <div className="project-detail-left sticky-js">
+              <div ref={leftBoxRef} className="project-detail-left sticky-js">
                 <img
                   src={resolveImage(project.mainimg)}
                   className="img-fluid"
                   alt={project.title}
+                  onLoad={updateStickyOffset}
                 />
               </div>
             </div>
 
             {/* RIGHT CONTENT */}
             <div className="col-lg-7 col-md-7 mt-3">
-              <div className="project-detail-right">
+              <div ref={rightBoxRef} className="project-detail-right">
                 <span className="project-tag">{project.projectCategory}</span>
 
                 <h2 className="main-head">{project.title}</h2>
@@ -221,9 +295,9 @@ const ProjectDetailMain = ({ project: projectProp }) => {
                 <div className="notes-box">
                   <FaRegStickyNote className="notes-icon" />
                   <p>
-                    {detailCopy.notePrefix}{" "}
-                    <strong>{detailCopy.noteCompany}</strong>
-                    {detailCopy.noteSuffix}
+                    {project.notePrefix ?? detailCopy.notePrefix}{" "}
+                    <strong>{project.noteCompany ?? detailCopy.noteCompany}</strong>
+                    {project.noteSuffix ?? detailCopy.noteSuffix}
                   </p>
                 </div>
               </div>

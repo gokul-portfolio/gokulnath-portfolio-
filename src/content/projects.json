@@ -68,20 +68,25 @@
       "title": "RubyMuse Fashion Store",
       "projectCategory": "E-Commerce Website",
       "category": "web",
-      "role": "UI Design, Frontend Development, SEO, CMS Integration",
+      "role": "Full-Stack Engineering, UI/UX Architecture, Backend APIs & Database Design",
       "objective": "Build a modern e-commerce platform for RubyMuse that showcases fashion collections with seamless shopping experience, fast checkout, and SEO-friendly structure.",
       "description": "A modern and responsive fashion e-commerce website designed to showcase premium clothing collections and enable smooth online shopping.",
       "longDescription": "RubyMuse is a fashion-focused e-commerce site built with an elegant UI, dynamic product catalog, and secure shopping flow. The platform highlights seasonal collections, product details, size availability, and customer trust elements. Optimized for SEO, fast performance, and a seamless experience across mobile and desktop devices.",
       "mainimg": "projects/rubymuse/main-layout.webp",
       "thumbnail": "projects/rubymuse/img-1.webp",
       "tech": [
-        "HTML",
-        "CSS",
-        "PHP",
-        "JavaScript",
-        "Bootstrap",
-        "Swiper",
-        "GSAP"
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma ORM",
+        "JWT Auth",
+        "Redis",
+        "GSAP",
+        "Swiper"
       ],
       "features": [
         "Modern UI/UX design aligned with fashion aesthetics",
@@ -95,25 +100,28 @@
         "Secure checkout flow and form validation",
         "Clean, scalable, and maintainable codebase"
       ],
-      "solution": "Developed a responsive frontend and integrated dynamic product modules with PHP. Added Swiper for carousels, GSAP for micro animations, and optimized SEO parameters. Ensured smooth user experience with cart, wishlist, and size selection features.",
+      "solution": "Architected a full-stack e-commerce platform using Next.js, React.js, TypeScript, and Tailwind CSS on the frontend, paired with Node.js, Express.js, JWT authentication, and RESTful APIs on the backend. Designed relational product, cart, wishlist, and order schemas in PostgreSQL with Prisma ORM, backed by Redis caching, Swiper carousels, and GSAP micro-animations.",
       "targetAudience": "Fashion-conscious buyers, online shoppers, and trend seekers",
       "deliverables": [
-        "UI/UX Design",
-        "Frontend Development",
-        "SEO Optimization",
-        "E-commerce Setup",
-        "Deployment"
+        "Full-Stack Architecture",
+        "Next.js & TypeScript Frontend",
+        "Node.js & Express REST APIs",
+        "PostgreSQL & Prisma Schema",
+        "Technical SEO & Deployment"
       ],
       "challenges": [
         "Managing product image optimization while preserving quality",
         "Ensuring smooth performance with multiple dynamic modules",
         "Maintaining UI consistency across different screen sizes"
       ],
-      "deployment": "Hostinger Shared Hosting",
-      "client": "Personal Project / Sample Brand",
+      "deployment": "Vercel & Managed PostgreSQL",
+      "client": "Personal / Freelance Project",
+      "notePrefix": "This is a",
+      "noteCompany": "Personal / Freelance Project",
+      "noteSuffix": ", architected and developed independently end-to-end with full-stack engineering, UI/UX design, and performance optimization.",
       "duration": "4 Weeks",
       "status": "Completed",
-      "liveUrl": "https://rubymuse.in/demo/",
+      "liveUrl": null,
       "industry": "Fashion & Ecommerce",
       "tools": [
         "Figma",
@@ -150,49 +158,53 @@
       "title": "The F Studio - Fashion Salon",
       "projectCategory": "Business Website",
       "category": "web",
-      "role": "UI Design, Frontend Development, SEO Optimization, Performance Enhancement",
-      "objective": "Develop a premium salon website for The F Studio to showcase beauty services, attract local clients, and enhance online visibility with a modern, SEO-friendly, and mobile-responsive design.",
-      "description": "A modern and elegant salon website designed to highlight beauty services, customer experience, and brand identity.",
-      "longDescription": "The F Studio is a fashion and beauty salon website crafted with a clean, luxurious design to reflect the brand’s premium services. The website showcases various offerings such as hair styling, skincare, bridal makeup, and grooming services with visually appealing layouts. It focuses on delivering a smooth user experience with fast loading, mobile responsiveness, and easy navigation. SEO optimization and local search enhancements help attract nearby customers and increase bookings.",
+      "role": "Frontend Engineering, Semantic HTML5, Responsive UI/UX & Technical SEO",
+      "objective": "Engineer a high-converting, SEO-first business website for The F Studio that ranks for local beauty & bridal searches while delivering a luxury, mobile-first booking experience.",
+      "description": "A luxury, SEO-engineered salon and beauty website built with semantic HTML5, responsive Bootstrap 5, and Core Web Vitals performance tuning.",
+      "longDescription": "The F Studio is a premium fashion and beauty salon web platform crafted to elevate brand authority and drive local appointment inquiries. Engineered with clean semantic HTML5 heading hierarchies, structured JSON-LD local business metadata, optimized WebP imagery, and smooth GSAP interactions—ensuring rapid First Contentful Paint, high Lighthouse SEO scores, and seamless browsing across mobile and desktop devices.",
       "mainimg": "projects/f-studio/main-layout.webp",
       "thumbnail": "projects/f-studio/img-1.webp",
       "tech": [
-        "HTML",
-        "CSS",
+        "HTML5",
+        "CSS3",
+        "Bootstrap 5",
         "JavaScript",
-        "Bootstrap",
+        "PHP",
         "GSAP",
-        "WOW.js",
-        "Laraval"
+        "Technical SEO",
+        "Google Analytics",
+        "Google Search Console"
       ],
       "features": [
-        "Elegant and modern UI design reflecting salon branding",
-        "Fully responsive layout for mobile, tablet, and desktop users",
-        "Service showcase with detailed descriptions and visuals",
-        "Smooth animations and transitions for premium user experience",
-        "Fast-loading pages with optimized images and assets",
-        "SEO-friendly structure with local search optimization",
-        "Contact and appointment inquiry forms",
-        "Google Maps integration for easy location access",
-        "Cross-browser compatibility for consistent performance",
-        "Clean and maintainable codebase"
+        "Semantic HTML5 structure (header, main, section, article) for search engine crawlability",
+        "Local SEO architecture with OpenGraph tags, meta descriptions & schema-ready markup",
+        "Luxury responsive UI tailored across mobile, tablet, and desktop viewports",
+        "Dedicated service showcases for hair styling, skincare, bridal makeup, and grooming",
+        "Core Web Vitals optimization with compressed WebP assets and lazy-loaded media",
+        "Smooth GSAP scroll-reveal transitions without layout shift (CLS)",
+        "Fast PHP-backed appointment & contact inquiry handling with validation",
+        "Google Analytics & Search Console integration for traffic and keyword tracking",
+        "Clean, modular, W3C-compliant frontend codebase"
       ],
-      "solution": "Designed and developed a visually appealing salon website with a focus on user engagement and brand identity. Implemented smooth animations using GSAP, optimized images for performance, and structured content for better SEO ranking and local discoverability.",
-      "targetAudience": "Beauty and fashion-conscious customers, bridal clients, and local salon visitors",
+      "solution": "Architected a semantic HTML5 and Bootstrap 5 frontend integrated with lightweight PHP inquiry handlers. Tuned asset delivery with WebP compression, deferred scripts, and structured heading/meta hierarchies to maximize Google Lighthouse SEO and performance scores while keeping GSAP micro-animations silky smooth.",
+      "targetAudience": "Beauty and fashion-conscious clients, bridal customers, and local salon visitors",
       "deliverables": [
-        "UI/UX Design",
-        "Frontend Development",
-        "SEO Optimization",
-        "Performance Optimization",
-        "Deployment"
+        "Semantic HTML5 & CSS3 Frontend",
+        "Responsive UI/UX Design",
+        "On-Page & Local Technical SEO",
+        "Core Web Vitals Optimization",
+        "Production Deployment & Search Console Setup"
       ],
       "challenges": [
-        "Maintaining a premium and elegant design across all devices",
-        "Optimizing high-quality images without affecting load speed",
-        "Ensuring smooth animations without performance lag"
+        "Maintaining luxury high-resolution salon visuals while keeping LCP fast on mobile networks",
+        "Structuring rich service pages with clean heading hierarchy for local SEO rankings",
+        "Delivering smooth GSAP motion effects with zero cumulative layout shift (CLS)"
       ],
-      "deployment": "Hostinger Shared Hosting",
-      "client": "The F Studio Salon",
+      "deployment": "Hostinger Production Hosting",
+      "client": "The F Studio Salon (CloudDreams Project)",
+      "notePrefix": "Developed while working at",
+      "noteCompany": "CloudDreams",
+      "noteSuffix": ", contributing to semantic HTML5 frontend engineering, responsive UI/UX design, Core Web Vitals tuning, and technical SEO optimization.",
       "duration": "3 Weeks",
       "status": "Completed",
       "liveUrl": "https://thefstudio.in/",
@@ -232,58 +244,58 @@
       "title": "5K Car Care - Car Service Website",
       "projectCategory": "Business Website",
       "category": "web",
-      "role": "UI Design, Frontend Development, SEO Optimization, Performance Enhancement",
-      "objective": "Develop a modern and scalable website for 5K Car Care to showcase car services, highlight its 250+ branches network, and improve online visibility with a fast, responsive, and SEO-optimized platform.",
-      "description": "A professional and responsive car service website designed to promote automotive care services and a wide service network.",
-      "longDescription": "5K Car Care is a comprehensive automotive service website built to represent a growing brand with over 250+ branches across multiple locations. The platform showcases a wide range of services including car washing, detailing, polishing, and maintenance solutions. Designed with a clean and professional layout, the website ensures smooth navigation, fast loading, and mobile responsiveness. It emphasizes trust, service quality, and accessibility, making it easy for customers to explore services and connect with nearby branches. SEO optimization and structured content help improve search visibility and attract local customers.",
+      "role": "Full-Stack Frontend, Dynamic PHP/Laravel Integration & Technical SEO",
+      "objective": "Architect a high-speed, SEO-engineered automotive service platform for 5K Car Care to showcase detailing packages, spotlight its 250+ branch network, and drive local booking conversions.",
+      "description": "An SEO-first, multi-branch automotive care platform built with semantic HTML5, Laravel/MySQL dynamic modules, and Core Web Vitals optimization.",
+      "longDescription": "5K Car Care is a scalable automotive service web platform representing a 250+ branch network across South India. Engineered with clean semantic HTML5 landmarks, structured local SEO metadata, dynamic Laravel/MySQL service & branch listings, and WebP-optimized visuals—delivering fast mobile load times, strong local search rankings, and effortless customer booking journeys.",
       "mainimg": "projects/5k-car-care/main-layout.webp",
       "thumbnail": "projects/5k-car-care/img-1.webp",
       "tech": [
-        "HTML",
-        "CSS",
+        "HTML5",
+        "CSS3",
+        "Bootstrap 5",
         "JavaScript",
-        "Bootstrap",
         "PHP",
         "Laravel",
-        "GSAP",
-        "WOW.js",
-        "Swiper",
         "MySQL",
-        "SEO",
+        "GSAP",
+        "Swiper",
+        "Technical SEO",
         "Google Analytics",
         "Google Search Console"
       ],
       "features": [
-        "Clean and professional UI design for automotive services",
-        "Highlight of 250+ branches to build brand trust",
-        "Fully responsive design for all devices",
-        "Service listing with clear categorization",
-        "Fast-loading performance with optimized assets",
-        "SEO-friendly structure with local optimization",
-        "Smooth animations for better user engagement",
-        "Contact and inquiry forms for customer interaction",
-        "Google Maps integration for branch locations",
-        "Cross-browser compatibility and stable performance"
+        "Semantic HTML5 & clean heading hierarchy engineered for automotive search indexing",
+        "250+ branch network showcase with structured local SEO & Google Maps integration",
+        "Dynamic Laravel & MySQL backend for service packages, branch data, and inquiries",
+        "Responsive Bootstrap 5 layouts tuned for mobile, tablet, and desktop drivers",
+        "Core Web Vitals optimization with WebP image compression and lazy loading",
+        "Smooth GSAP & Swiper interactive carousels with zero layout shift (CLS)",
+        "Conversion-focused booking & franchise inquiry forms with validation",
+        "Google Analytics & Search Console tracking for organic traffic and branch leads"
       ],
-      "solution": "Developed a scalable and responsive website focusing on brand visibility and user experience. Highlighted the 250+ branch network to build trust and integrated smooth UI interactions using GSAP. Optimized performance and SEO structure to improve search rankings and local reach.",
-      "targetAudience": "Car owners, vehicle service seekers, and customers looking for reliable car care services",
+      "solution": "Built a semantic HTML5 and Bootstrap 5 frontend powered by PHP/Laravel and MySQL dynamic service & branch modules. Tuned Core Web Vitals via WebP optimization and deferred script loading, structured local SEO metadata for 250+ locations, and added smooth GSAP/Swiper interactions.",
+      "targetAudience": "Car owners, vehicle detailing seekers, and customers searching for nearby car care branches",
       "deliverables": [
-        "UI/UX Design",
-        "Frontend Development",
-        "SEO Optimization",
-        "Performance Optimization",
-        "Deployment"
+        "Semantic HTML5 & Responsive UI",
+        "PHP / Laravel & MySQL Integration",
+        "Multi-Branch Local Technical SEO",
+        "Core Web Vitals Performance Tuning",
+        "Production Deployment & Analytics"
       ],
       "challenges": [
-        "Showcasing a large network of 250+ branches effectively",
-        "Maintaining fast performance with multiple service sections",
-        "Ensuring consistent UI across different screen sizes"
+        "Organizing 250+ branch locations and multi-tier car care packages without cluttering UX",
+        "Keeping LCP and mobile page speed fast across rich automotive imagery",
+        "Maintaining consistent responsive alignment and smooth GSAP animations across devices"
       ],
-      "deployment": "Shared Hosting",
-      "client": "5K Car Care",
+      "deployment": "Production Hosting",
+      "client": "5K Car Care (CloudDreams Project)",
+      "notePrefix": "Developed while working at",
+      "noteCompany": "CloudDreams",
+      "noteSuffix": ", contributing to semantic HTML5 frontend engineering, Laravel/MySQL dynamic integration, Core Web Vitals tuning, and multi-branch technical SEO.",
       "duration": "3 Weeks",
       "status": "Completed",
-      "liveUrl": "https://icloudcs.in/5k-carcare/index",
+      "liveUrl": "https://5kcarcare.com/",
       "industry": "Automotive & Car Services",
       "tools": [
         "Figma",
@@ -1928,6 +1940,463 @@
         "layout/fly-zone/main-layout.webp",
         "layout/fly-zone/img-1.webp"
       ],
+      "repository": null
+    },
+    {
+      "order": 0,
+      "enabled": true,
+      "id": 107,
+      "slug": "sunsea-erp",
+      "title": "SunSea ERP - Enterprise Resource Planning System",
+      "projectCategory": "Enterprise Software / ERP",
+      "category": "software",
+      "tag": "Enterprise ERP",
+      "role": "Full-Stack Software Engineer, ERP Architecture, RBAC Security & PostgreSQL Schema Design",
+      "objective": "Engineer an end-to-end, multi-module Enterprise Resource Planning (ERP) platform for manufacturing, inventory, double-entry accounting, field sales collections, telecaller CRM, production planning, and payroll.",
+      "description": "A comprehensive full-stack Enterprise ERP platform unifying Administration, Inventory, Double-Entry Accounting, Sales Reps, Telecaller CRM, Production Planning, Financial Reporting, and Payroll.",
+      "longDescription": "SunSea ERP is a production-grade enterprise resource planning system built with React.js, Next.js, TypeScript, Express.js, Node.js, PostgreSQL, and Prisma ORM. It consolidates 8 mission-critical business modules—Administration & RBAC Masters, Multi-Store Inventory & Wastage Tracking, Full Double-Entry Accounting & Vouchers, Field Sales Rep Collection Sheets, Telecaller CRM Workspace, Machine-Level Production & Goods Dispatch, Keyboard-Shortcut Financial Statements (Balance Sheet, P&L, Trial Balance, MIS), and Automated Payroll & Attendance—into one cohesive, role-secured web application.",
+      "mainimg": "projects/sunsea/main-layout.webp",
+      "thumbnail": "projects/sunsea/main-layout.webp",
+      "tech": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma ORM",
+        "JWT Auth",
+        "RBAC Security",
+        "Redis"
+      ],
+      "features": [
+        "Administration & Masters: Customers, Suppliers, Employees, Machines, Shifts, Users & Roles (RBAC), Configuration, and Backup & Restore",
+        "Inventory & Warehouse: Categories, Storage Stores, Raw Materials, Wastage Store, Production & Sales Products, Stock Adjustments, Stock Journal, and Live Stock Status",
+        "Transactions & Double-Entry Accounting: Sales/Purchase Orders, Invoices, Credit/Debit Notes, Receipts, Payments, Expenses, Journal, Contra, and Quotations",
+        "Sales Reps & Field Collections: Daily Collection Sheets, Follow-up Reminders, and Cheque Transfers",
+        "Telecaller CRM: Dedicated Telecaller Workspace & Telecallers List for lead tracking and conversion",
+        "Production & Dispatch: Production Orders, Daily Machine Planning, and Goods Dispatch workflows",
+        "Financial Display & MIS: Balance Sheet (Ctrl+B), Profit & Loss, Trial Balance (Alt+Z), Account Books, Outstanding Analysis, and MIS Reports",
+        "Payroll & HR: Payroll Dashboard, Run Payroll, Attendance, Bonus Calculation, Salary Advances, Weekly & Monthly Payroll Reports"
+      ],
+      "solution": "Architected a modular TypeScript frontend (React.js & Next.js) paired with a RESTful Node.js/Express.js API layer and ACID-compliant PostgreSQL database via Prisma ORM. Implemented granular JWT + RBAC permissions across all 8 ERP modules, automated ledger/voucher posting, keyboard-shortcut financial reports, and Redis-backed session/query caching.",
+      "targetAudience": "Manufacturing enterprises, finance & accounting teams, inventory managers, sales representatives, telecallers, and HR/payroll administrators",
+      "deliverables": [
+        "Multi-Module ERP Frontend (React & Next.js)",
+        "Express.js & Node.js Enterprise REST APIs",
+        "PostgreSQL Relational Ledger & Prisma ORM Schema",
+        "JWT & Role-Based Access Control (RBAC)",
+        "Financial Statements (Balance Sheet, P&L, Trial Balance) & Payroll Engine"
+      ],
+      "challenges": [
+        "Maintaining strict ACID double-entry accounting consistency across invoices, returns, receipts, payments, and stock journals",
+        "Designing granular RBAC permissions across 8 interconnected departments (Admin, Inventory, Accounts, Sales, Telecaller, Production, Display, Payroll)",
+        "Optimizing complex MIS, Trial Balance, and multi-store stock aggregation queries in PostgreSQL"
+      ],
+      "deployment": "Enterprise Cloud & Managed PostgreSQL",
+      "client": "SunSea Enterprises (Kaizen Infinities)",
+      "duration": "Ongoing Production System",
+      "status": "Production",
+      "liveUrl": null,
+      "industry": "Manufacturing, Accounting & Enterprise ERP",
+      "tools": [
+        "VS Code",
+        "Postman",
+        "Figma"
+      ],
+      "analytics": [
+        "PostgreSQL",
+        "MIS Reporting"
+      ],
+      "seoKeywords": [
+        "enterprise ERP software",
+        "React Next.js PostgreSQL ERP",
+        "inventory accounting production ERP",
+        "RBAC payroll MIS system"
+      ],
+      "timeline": [
+        "Core Architecture, RBAC & Masters - Phase 1",
+        "Inventory, Double-Entry Accounting & Vouchers - Phase 2",
+        "Production, Sales Reps, Telecaller CRM & Payroll - Phase 3",
+        "Balance Sheet, P&L, Trial Balance & MIS Reports - Phase 4"
+      ],
+      "screenshots": [
+        "projects/sunsea/main-layout.webp",
+        "projects/sunsea/img-1.webp",
+        "projects/sunsea/img-2.webp",
+        "projects/sunsea/img-3.webp"
+      ],
+      "notePrefix": "Engineered while working at",
+      "noteCompany": "Kaizen Infinities",
+      "noteSuffix": ", architecting full-stack ERP modules, PostgreSQL/Prisma relational schemas, RBAC security, and high-performance enterprise workflows.",
+      "repository": null
+    },
+    {
+      "order": 1,
+      "enabled": true,
+      "id": 108,
+      "slug": "finledger-erp",
+      "title": "FinLedger Pro - Industrial Accounting & Payroll ERP",
+      "projectCategory": "Enterprise Accounting Software",
+      "category": "software",
+      "tag": "Accounting ERP",
+      "role": "Full-Stack Software Engineer, Double-Entry Ledger Architecture, Payroll Engine & PostgreSQL Design",
+      "objective": "Build a full-fledged industrial accounting and payroll management platform supporting double-entry vouchers, real-time Balance Sheet & Trial Balance generation, and automated shift-based payroll.",
+      "description": "An advanced industrial accounting & payroll software featuring Sales/Purchase vouchers, Payments/Receipts, Balance Sheet, Trial Balance, P&L, and automated Payroll.",
+      "longDescription": "FinLedger Pro is a full-stack industrial accounting and financial management ERP engineered with React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, and Prisma ORM. It automates double-entry bookkeeping across Sales Invoices, Purchase Bills, Credit/Debit Notes, Receipts, Payments, Journal, and Contra vouchers—generating instant Balance Sheets, Profit & Loss statements, Trial Balances, and shift-based industrial Payroll with strict RBAC governance.",
+      "mainimg": "projects/finledger-erp/main-layout.jpg",
+      "thumbnail": "projects/finledger-erp/main-layout.jpg",
+      "tech": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma ORM",
+        "JWT Auth",
+        "RBAC Security",
+        "Redis"
+      ],
+      "features": [
+        "Double-Entry General Ledger with automated Debit/Credit balancing and immutable audit trails",
+        "Transactions Suite: Sales Order/Invoice, Purchase Order/Invoice, Cr./Dr. Notes, Receipts, Payments, Expenses, Journal & Contra",
+        "Instant Financial Statements: Balance Sheet (Ctrl+B), Profit & Loss, Trial Balance (Alt+Z), and Account Books",
+        "Outstanding & Aging Analysis for Sundry Debtors and Creditors with automated follow-up tracking",
+        "Industrial Payroll Engine: Shift Attendance, Run Payroll, Overtime & Bonus Calculation, and Salary Advances",
+        "Weekly & Monthly Payroll Reports with PDF/Excel export support",
+        "Multi-Branch / Godown Cost-Center accounting and GST/Tax ledger automation",
+        "Role-Based Access Control (RBAC) with JWT Auth and Redis-cached MIS dashboards"
+      ],
+      "solution": "Designed an ACID-compliant relational accounting schema in PostgreSQL using Prisma ORM so every Sales, Purchase, Receipt, Payment, and Payroll transaction posts balanced double-entry journal lines atomically. Built a responsive Next.js/React TypeScript interface with keyboard-driven financial statements and Redis-accelerated MIS aggregations.",
+      "targetAudience": "Manufacturing industries, finance controllers, chartered accountants, and enterprise HR/payroll teams",
+      "deliverables": [
+        "Double-Entry Accounting & Voucher Engine",
+        "Balance Sheet, P&L & Trial Balance Reporting",
+        "Industrial Payroll & Shift Attendance Module",
+        "PostgreSQL + Prisma Relational Ledger Schema",
+        "JWT & RBAC Security Governance"
+      ],
+      "challenges": [
+        "Guaranteeing zero-discrepancy double-entry ledger integrity under concurrent invoice and payment postings",
+        "Computing real-time Trial Balance and Balance Sheet rollups across high-volume industrial transactions",
+        "Integrating shift-based attendance, overtime, bonus, and salary advance deductions directly into accounting ledgers"
+      ],
+      "deployment": "Enterprise Cloud & Managed PostgreSQL",
+      "client": "Industrial Accounting Suite (Kaizen Infinities)",
+      "duration": "Production Enterprise Suite",
+      "status": "Production",
+      "liveUrl": null,
+      "industry": "Industrial Accounting, Finance & Payroll",
+      "tools": [
+        "VS Code",
+        "Postman",
+        "Figma"
+      ],
+      "analytics": [
+        "PostgreSQL",
+        "MIS Reporting"
+      ],
+      "seoKeywords": [
+        "industrial accounting software",
+        "balance sheet trial balance ERP",
+        "double entry accounting PostgreSQL",
+        "payroll sales purchase management software"
+      ],
+      "timeline": [
+        "Double-Entry Ledger & Chart of Accounts - Phase 1",
+        "Sales, Purchase, Payment, Receipt & Vouchers - Phase 2",
+        "Balance Sheet, P&L, Trial Balance & MIS - Phase 3",
+        "Industrial Payroll, Attendance & RBAC - Phase 4"
+      ],
+      "screenshots": [
+        "projects/finledger-erp/main-layout.jpg",
+        "projects/finledger-erp/img-1.jpg",
+        "projects/finledger-erp/img-2.jpg",
+        "projects/finledger-erp/img-3.jpg"
+      ],
+      "notePrefix": "Engineered while working at",
+      "noteCompany": "Kaizen Infinities",
+      "noteSuffix": ", architecting full-stack industrial accounting ledgers, Balance Sheet & Trial Balance engines, payroll automation, and RBAC security.",
+      "repository": null
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "id": 109,
+      "slug": "noble-commerce",
+      "title": "Noble Commerce - Full-Stack E-Commerce Platform",
+      "projectCategory": "Enterprise E-Commerce SaaS",
+      "category": "software",
+      "tag": "E-Commerce SaaS",
+      "role": "Full-Stack Architect, Token-Driven UI Design System, API Engineering & Database Design",
+      "objective": "Architect an end-to-end, production-grade e-commerce management platform combining a storefront, multi-warehouse inventory, CRM/orders console, and a centralized 40+ component UI design system.",
+      "description": "An end-to-end full-stack e-commerce platform with a Super Admin Console, Catalog/CRM/Inventory modules, Cloudinary media pipeline, and a 40+ component UI library.",
+      "longDescription": "Noble Commerce is a comprehensive, end-to-end e-commerce management platform engineered with Next.js, React.js, TypeScript, Tailwind CSS, Node.js, Express.js, PostgreSQL, and Prisma ORM. It pairs a high-converting storefront and secure Super Admin Console (Catalog, Brands, Reviews, Orders, Customers, Coupons, Returns/Refunds, Multi-Warehouse Stock) with a centralized token-driven UI Component Library powered by TanStack Table v8, React Hook Form, Zod schema validation, ⌘K quick search, Light/Dark theming, and Cloudinary media optimization.",
+      "mainimg": "projects/noble-commerce/main-layout.jpg",
+      "thumbnail": "projects/noble-commerce/main-layout.jpg",
+      "tech": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "TanStack Table",
+        "React Hook Form",
+        "Zod",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma ORM",
+        "JWT Auth",
+        "RBAC Security",
+        "Cloudinary",
+        "Redis"
+      ],
+      "features": [
+        "Catalog Engine: Products, Categories, Brands, and moderated Product Reviews with Cloudinary CDN image pipelines",
+        "Sales & CRM Suite: End-to-end Orders lifecycle, Customers directory, Coupons & Discounts, and Returns & Refunds",
+        "Multi-Warehouse Inventory: Real-time Stock Management, low-stock alerts, and warehouse-level allocation",
+        "Design System & UI Playground: 40+ token-driven reusable components, specialized action wrappers, and interactive controls",
+        "Data Grids & Validation: TanStack Table v8 server-side sorting/filtering paired with React Hook Form + Zod schemas",
+        "Admin Console UX: ⌘K global quick search, Light/Dark theme switcher, collapsible sidebar, and Super Admin RBAC"
+      ],
+      "solution": "Built a unified Next.js & TypeScript frontend backed by an Express.js/Node.js REST API layer and PostgreSQL via Prisma ORM. Standardized UI development with a 40+ component token-driven library (TanStack Table v8 + Zod), integrated Cloudinary for automated media transforms, and secured multi-role admin operations with JWT + RBAC and Redis caching.",
+      "targetAudience": "D2C e-commerce brands, retail operations teams, warehouse managers, and full-stack product teams",
+      "deliverables": [
+        "End-to-End E-Commerce Admin Console & Storefront",
+        "40+ Component Token-Driven Design System",
+        "Node.js, Express & PostgreSQL/Prisma Backend",
+        "Cloudinary Media & Redis Caching Pipeline",
+        "JWT & Super Admin RBAC Security"
+      ],
+      "challenges": [
+        "Designing a 40+ reusable component system with strict TypeScript + Zod validation across complex commerce forms",
+        "Synchronizing multi-warehouse inventory levels atomically with order placement, cancellations, and refunds",
+        "Maintaining sub-second dashboard and TanStack Table query responsiveness with Redis caching"
+      ],
+      "deployment": "Vercel, Managed PostgreSQL & Cloudinary CDN",
+      "client": "Noble Commerce (End-to-End Product)",
+      "duration": "Full-Stack Product Build",
+      "status": "Production",
+      "liveUrl": null,
+      "industry": "E-Commerce & Retail SaaS",
+      "tools": [
+        "VS Code",
+        "Postman",
+        "Figma"
+      ],
+      "analytics": [
+        "PostgreSQL",
+        "Cloudinary"
+      ],
+      "seoKeywords": [
+        "full-stack ecommerce platform",
+        "Next.js PostgreSQL ecommerce admin",
+        "TanStack Table Zod design system",
+        "multi-warehouse inventory ecommerce SaaS"
+      ],
+      "timeline": [
+        "Design System, Tokens & UI Playground - Phase 1",
+        "Catalog, Cloudinary Media & RBAC Auth - Phase 2",
+        "Orders, CRM, Coupons & Multi-Warehouse Inventory - Phase 3",
+        "Performance Tuning, Redis Caching & Deployment - Phase 4"
+      ],
+      "screenshots": [
+        "projects/noble-commerce/main-layout.jpg",
+        "projects/noble-commerce/img-1.png",
+        "projects/noble-commerce/img-2.jpg",
+        "projects/noble-commerce/img-3.jpg",
+        "projects/noble-commerce/img-4.png"
+      ],
+      "notePrefix": "This is a",
+      "noteCompany": "Full-Stack End-to-End Product",
+      "noteSuffix": ", architected independently with a 40+ component UI design system, TanStack Table v8, Zod, PostgreSQL/Prisma, Cloudinary, and RBAC.",
+      "repository": null
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "id": 110,
+      "slug": "volttrack-motor-inventory",
+      "title": "VoltTrack - Motor Industry Inventory & Plant ERP",
+      "projectCategory": "Industrial Inventory & Manufacturing Software",
+      "category": "software",
+      "tag": "Motor Inventory",
+      "role": "Full-Stack Software Engineer, Motor Inventory Architecture, BOM Engine & PostgreSQL Design",
+      "objective": "Build an end-to-end inventory and plant management software tailored for the electric motor manufacturing industry—unifying raw material stores, copper/winding consumption, BOM assembly, serial traceability, and automated reorder procurement.",
+      "description": "An end-to-end industrial inventory management platform for motor manufacturing covering Multi-Warehouse Stock, BOM Assembly, Serial Traceability, GRN, and Reorder Alerts.",
+      "longDescription": "VoltTrack is a specialized end-to-end inventory and production management system engineered for the electric motor manufacturing industry using Next.js, React.js, TypeScript, Tailwind CSS, TanStack Table, Node.js, Express.js, PostgreSQL, and Prisma ORM. It tracks every component from supplier GRN inward—Copper Winding Wire, Silicon Steel Laminations, Bearings, Rotor Shafts, and Cast Iron Frames—through Bill of Materials (BOM) assembly, QA load testing, and serial-numbered finished motor dispatch across multiple stores and warehouses.",
+      "mainimg": "projects/volttrack-motor-inventory/main-layout.jpg",
+      "thumbnail": "projects/volttrack-motor-inventory/main-layout.jpg",
+      "tech": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "TanStack Table",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma ORM",
+        "JWT Auth",
+        "RBAC Security",
+        "Redis"
+      ],
+      "features": [
+        "Motor SKU & Spec Catalog: Organized by Horsepower (1HP–50HP), RPM, Phase, Frame Size, and Voltage",
+        "Multi-Warehouse & Bin Tracking: Raw Material Store, Copper & Winding Store, WIP Assembly, Finished Motors Store, and Wastage/Scrap Store",
+        "Bill of Materials (BOM) Engine: Automated raw material deduction per motor assembly batch with wastage variance tracking",
+        "Batch & Serial Number Traceability: End-to-end tracking from supplier GRN and QA load testing to customer dispatch",
+        "Procurement & GRN Console: Supplier Purchase Orders, Goods Receipt Note (GRN) QC inspection, and Stock Adjustments",
+        "Automated Reorder Alerts: Min/Max stock threshold monitoring with one-click Auto-PO generation for critical motor parts",
+        "Stock Journal & Audit Logs: Immutable inward/outward movement history with JWT + RBAC department permissions"
+      ],
+      "solution": "Architected a full-stack TypeScript web platform with Next.js, TanStack Table v8, and Node.js/Express.js APIs backed by an ACID-compliant PostgreSQL schema via Prisma ORM. Implemented atomic BOM material consumption transactions, real-time multi-store bin balances, automated reorder threshold triggers, and Redis-cached plant dashboards.",
+      "targetAudience": "Electric motor manufacturers, plant inventory controllers, production planners, procurement teams, and QA engineers",
+      "deliverables": [
+        "Motor SKU & Multi-Warehouse Inventory Module",
+        "Bill of Materials (BOM) & Assembly Sync Engine",
+        "Serial Number Traceability & QA Dispatch Workflow",
+        "Supplier PO, GRN Inspection & Reorder Alerts",
+        "PostgreSQL/Prisma Relational Schema & RBAC Security"
+      ],
+      "challenges": [
+        "Maintaining accurate real-time copper, lamination, and bearing stock across parallel assembly shifts and wastage stores",
+        "Enforcing atomic BOM deductions and serial-number uniqueness during high-volume motor production runs",
+        "Delivering fast filtering across thousands of SKUs, batches, and bin locations using TanStack Table and PostgreSQL indexing"
+      ],
+      "deployment": "Enterprise Cloud & Managed PostgreSQL",
+      "client": "VoltTrack Industrial Suite (Kaizen Infinities)",
+      "duration": "Production Enterprise Suite",
+      "status": "Production",
+      "liveUrl": null,
+      "industry": "Electric Motor Manufacturing & Inventory",
+      "tools": [
+        "VS Code",
+        "Postman",
+        "Figma"
+      ],
+      "analytics": [
+        "PostgreSQL",
+        "MIS Reporting"
+      ],
+      "seoKeywords": [
+        "motor industry inventory software",
+        "manufacturing BOM inventory ERP",
+        "multi-warehouse stock management Next.js",
+        "GRN serial traceability PostgreSQL"
+      ],
+      "timeline": [
+        "Motor SKU Catalog, Multi-Store & Bin Architecture - Phase 1",
+        "BOM Engine, Winding & WIP Consumption - Phase 2",
+        "GRN, Supplier PO & Automated Reorder Alerts - Phase 3",
+        "Serial Traceability, QA Dispatch & RBAC - Phase 4"
+      ],
+      "screenshots": [
+        "projects/volttrack-motor-inventory/main-layout.jpg",
+        "projects/volttrack-motor-inventory/img-1.jpg",
+        "projects/volttrack-motor-inventory/img-2.jpg",
+        "projects/volttrack-motor-inventory/img-3.jpg"
+      ],
+      "notePrefix": "Engineered while working at",
+      "noteCompany": "Kaizen Infinities",
+      "noteSuffix": ", architecting end-to-end motor manufacturing inventory, BOM consumption, serial traceability, and PostgreSQL/Prisma workflows.",
+      "repository": null
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "id": 111,
+      "slug": "smart-gst-ocr",
+      "title": "Smart GST Billing & Invoice OCR System",
+      "projectCategory": "AI-Powered Financial SaaS",
+      "category": "software",
+      "tag": "AI · GST OCR",
+      "role": "Full-Stack Software Engineer, AI OCR Pipeline, Multi-Tenant SaaS & GST Tax Engine",
+      "objective": "Automate supplier invoice digitization, GST tax calculation, duplicate invoice detection, and GSTR-ready financial reporting for SMBs using Google Gemini API and Tesseract OCR.",
+      "description": "An AI-powered GST billing and invoice digitization platform automating supplier invoice extraction, CGST/SGST/IGST calculation, multi-tenant RBAC, and ITC analytics.",
+      "longDescription": "Smart GST Billing & Invoice OCR System is a full-stack AI-powered billing, invoice digitization, and tax automation platform built with React.js, TypeScript, Tailwind CSS, Redux Toolkit, Recharts, Node.js, Express.js, PostgreSQL, Prisma ORM, Google Gemini API, and Tesseract OCR. It transforms unstructured PDF/JPG/PNG supplier invoices into validated JSON records with human-in-the-loop side-by-side verification, automated intra-state/inter-state GST rules, duplicate detection, multi-tenant RBAC, and downloadable PDF/CSV GST reports.",
+      "mainimg": "projects/smart-gst-ocr/main-layout.jpg",
+      "thumbnail": "projects/smart-gst-ocr/main-layout.jpg",
+      "tech": [
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Redux Toolkit",
+        "Recharts",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma ORM",
+        "Google Gemini API",
+        "Tesseract OCR",
+        "JWT Auth",
+        "RBAC Security",
+        "Zod",
+        "Cloudinary",
+        "PDFKit",
+        "Docker"
+      ],
+      "features": [
+        "AI-Powered Invoice OCR: Google Gemini API & Tesseract OCR extract GSTIN, invoice numbers, dates, HSN/SAC codes, and tax breakdowns from PDF/JPG/PNG uploads into structured JSON",
+        "Human-in-the-Loop Verification: Side-by-side invoice scan preview and editable extracted form with automatic tax math and discrepancy alerts",
+        "Automated GST Tax Engine: Dynamic intra-state (CGST + SGST) and inter-state (IGST) calculation with GSTIN state-code validation and HSN rate rules",
+        "Purchase & Sales Management: End-to-end supplier/customer billing, purchase & sales registers, and PDFKit invoice generation",
+        "Multi-Tenant Architecture & RBAC: Strict business-level data isolation with JWT authentication for Admin, Accountant, and Staff roles",
+        "Duplicate Invoice Detection: Database-level unique constraints across business, supplier GSTIN, invoice number, and financial year",
+        "Financial Analytics & GST Reporting: Recharts dashboards for Input Tax Credit (ITC), Output GST, HSN-wise tax summaries, and PDF/CSV/Excel exports",
+        "Audit Trail & Activity Monitoring: Immutable modification history and approval status tracking across financial operations"
+      ],
+      "solution": "Built a multi-tenant TypeScript SaaS platform combining Google Gemini API + Tesseract OCR with Zod validation schemas and a side-by-side human-in-the-loop review UI. Implemented an ACID-compliant PostgreSQL/Prisma schema with composite unique constraints for duplicate prevention, automated CGST/SGST/IGST rules, Cloudinary document storage, PDFKit billing, and Dockerized CI/CD deployment.",
+      "targetAudience": "Small and medium-sized businesses (SMBs), chartered accountants, finance teams, and multi-entity organizations",
+      "deliverables": [
+        "AI Invoice OCR & JSON Extraction Pipeline (Gemini + Tesseract)",
+        "Side-by-Side Human-in-the-Loop Verification UI",
+        "Automated CGST / SGST / IGST Tax & Duplicate Detection Engine",
+        "Multi-Tenant PostgreSQL + Prisma SaaS Backend with RBAC",
+        "ITC Analytics, HSN Reports, PDFKit Invoices & Docker Setup"
+      ],
+      "challenges": [
+        "Normalizing noisy, varied supplier PDF/image invoice layouts into reliable structured JSON using Gemini + Tesseract fallback validation",
+        "Preventing duplicate invoice postings and rounding discrepancies across multi-rate HSN line items",
+        "Enforcing strict multi-tenant data isolation and role-based permissions across Admin, Accountant, and Staff workflows"
+      ],
+      "deployment": "Dockerized Cloud & Managed PostgreSQL",
+      "client": "Smart GST SaaS (Full-Stack AI Product)",
+      "duration": "End-to-End SaaS Build",
+      "status": "Production",
+      "liveUrl": null,
+      "industry": "FinTech, GST Billing & AI Document Automation",
+      "tools": [
+        "VS Code",
+        "Postman",
+        "Figma"
+      ],
+      "analytics": [
+        "Recharts",
+        "PostgreSQL"
+      ],
+      "seoKeywords": [
+        "AI GST billing software",
+        "invoice OCR Gemini Tesseract",
+        "multi-tenant accounting SaaS",
+        "CGST SGST IGST tax engine"
+      ],
+      "timeline": [
+        "Multi-Tenant Auth, RBAC & PostgreSQL/Prisma Schema - Phase 1",
+        "Gemini + Tesseract OCR Pipeline & Side-by-Side Verification - Phase 2",
+        "GST Tax Engine, Duplicate Detection & Purchase/Sales Registers - Phase 3",
+        "ITC Analytics, PDFKit Reports & Docker CI/CD - Phase 4"
+      ],
+      "screenshots": [
+        "projects/smart-gst-ocr/main-layout.jpg",
+        "projects/smart-gst-ocr/img-1.jpg",
+        "projects/smart-gst-ocr/img-2.jpg",
+        "projects/smart-gst-ocr/img-3.jpg"
+      ],
+      "notePrefix": "This is an",
+      "noteCompany": "AI-Powered Full-Stack SaaS Product",
+      "noteSuffix": ", engineered end-to-end with Google Gemini API, Tesseract OCR, PostgreSQL/Prisma, multi-tenant RBAC, and automated GST reporting.",
       "repository": null
     }
   ]

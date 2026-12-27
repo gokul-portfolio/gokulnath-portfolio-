@@ -8,9 +8,11 @@ import ProjectCards from "./ProjectCard";
 import ProjectGalleryCard from "./ProjectGalleryCard";
 import projectsContent from "../../content/projects.json";
 import postersContent from "../../content/posters.json";
+import useClickSound from "../../hooks/useClickSound";
 import { sortByOrder } from "../../utils/contentHelpers";
 
 const ProjectShowCase = () => {
+  const playClickSound = useClickSound();
   const config = projectsContent.showcase;
   const itemsPerPage = config.itemsPerPage || 6;
 
@@ -121,23 +123,31 @@ const ProjectShowCase = () => {
 
         {/* PAGINATION */}
         {totalPages > 1 && (
-          <div className="project-pagination text-center mt-4">
+          <div className="project-pagination">
             <button
               type="button"
+              className="project-page-btn"
               disabled={currentPage <= 1}
-              onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+              onClick={() => {
+                playClickSound();
+                setCurrentPage((p) => Math.max(1, p - 1));
+              }}
             >
               ← Prev
             </button>
 
-            <span className="mx-3">
-              Page {currentPage} of {totalPages}
+            <span className="project-count-label">
+              Page <strong>{currentPage}</strong> of <strong>{totalPages}</strong>
             </span>
 
             <button
               type="button"
+              className="project-page-btn"
               disabled={currentPage >= totalPages}
-              onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+              onClick={() => {
+                playClickSound();
+                setCurrentPage((p) => Math.min(totalPages, p + 1));
+              }}
             >
               Next →
             </button>

@@ -3,6 +3,7 @@
 import React, { useMemo } from "react";
 import Aboutus from "./About";
 import AboutTimeline from "./AboutTimeline";
+import AboutEducation from "./AboutEducation";
 import WhyChoose from "./WhyChoose";
 import aboutContent from "../../content/about.json";
 import { sortByOrder } from "../../utils/contentHelpers";
@@ -10,6 +11,7 @@ import { sortByOrder } from "../../utils/contentHelpers";
 const SECTION_COMPONENTS = {
   aboutHero: Aboutus,
   aboutTimeline: AboutTimeline,
+  aboutEducation: AboutEducation,
   aboutStats: WhyChoose,
 };
 

@@ -16,6 +16,15 @@ const ProjectCards = ({
 }) => {
   const detailPath = `/projectdetail/${link}`;
   const orderBadge = String(index + 1).padStart(2, "0");
+  const visibleTech = tech.slice(0, 4);
+  const extraTechCount = Math.max(0, tech.length - visibleTech.length);
+
+  const handleCardMove = (event) => {
+    const card = event.currentTarget;
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty("--mx", `${event.clientX - rect.left}px`);
+    card.style.setProperty("--my", `${event.clientY - rect.top}px`);
+  };
 
   return (
     <Col
@@ -25,7 +34,10 @@ const ProjectCards = ({
       className="d-flex project-reveal"
       style={{ "--proj-idx": index % 2 }}
     >
-      <article className="project-card w-100">
+      <article className="project-card w-100" onMouseMove={handleCardMove}>
+        <span className="project-card-spotlight" aria-hidden="true" />
+        <div className="project-card-top-bar" aria-hidden="true" />
+
         <Link
           href={detailPath}
           className="project-img"
@@ -56,9 +68,12 @@ const ProjectCards = ({
           {description && <p className="project-summary">{description}</p>}
 
           <div className="tag-wrap">
-            {tech.slice(0, 5).map((item) => (
+            {visibleTech.map((item) => (
               <span key={item}>{item}</span>
             ))}
+            {extraTechCount > 0 && (
+              <span className="tag-more">+{extraTechCount}</span>
+            )}
           </div>
         </div>
       </article>

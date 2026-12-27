@@ -80,6 +80,113 @@
     {
       "order": 3,
       "enabled": true,
+      "type": "aboutEducation",
+      "data": {
+        "bgHeader": "Education",
+        "subTitle": "Academic Background",
+        "heading": "Degrees, Distinctions & Campus Leadership",
+        "items": [
+          {
+            "order": 1,
+            "enabled": true,
+            "icon": "FaGraduationCap",
+            "institution": "PVP Arts and Science College",
+            "degree": "Master of Science (M.Sc.), Computer Science",
+            "period": "May 2024 – May 2026",
+            "grade": "8.34 CGPA",
+            "summary": "Focused on Full-Stack Web Development and modern web architectures using React.js, Node.js, and the MERN Stack.",
+            "activities": [
+              "Coding Club",
+              "Web Development",
+              "Team Collaboration",
+              "Technical Events Participation"
+            ],
+            "skills": ["Critical Thinking", "Event & Project Coordination", "MERN Stack"]
+          },
+          {
+            "order": 2,
+            "enabled": true,
+            "icon": "FaUniversity",
+            "institution": "The Gandhigram Rural Institute – Deemed to be University",
+            "degree": "Bachelor's Degree, Computer Science",
+            "period": "May 2021 – Mar 2024",
+            "grade": "7.57 CGPA · First Class",
+            "summary": "Completed undergraduate studies in Computer Science at Dindigul with active involvement in technical, IoT, and student leadership programs.",
+            "activities": [
+              "Student Council",
+              "Tech Club",
+              "IoT Club",
+              "NSS",
+              "Environmental Club",
+              "Cultural Society",
+              "Sports Team",
+              "Volunteer Programs",
+              "College Fest Organizer",
+              "Coding Club",
+              "Debate & Quiz Competitions",
+              "Social Awareness Initiatives"
+            ],
+            "skills": ["Industrial IoT (IIoT)", "Social Impact Assessment", "Team Leadership"]
+          },
+          {
+            "order": 3,
+            "enabled": true,
+            "icon": "FaSchool",
+            "institution": "Prism Matric Higher Secondary School",
+            "degree": "Higher Secondary Education (+2), Computer Science",
+            "period": "May 2020 – Mar 2021",
+            "grade": "A Grade · 80.33% · Distinction",
+            "summary": "Completed Higher Secondary specialization in Computer Science while leading inter-house events and technical projects.",
+            "activities": [
+              "House Vice-Captain",
+              "Science Club",
+              "Computer Projects",
+              "Debate Club",
+              "Cultural Club",
+              "Sports Team",
+              "Inter-House Competitions",
+              "School Event Volunteer",
+              "Social Awareness Programs",
+              "Annual Day Participation"
+            ],
+            "skills": ["Leadership", "Computer Science", "Problem Solving"]
+          },
+          {
+            "order": 4,
+            "enabled": true,
+            "icon": "FaAward",
+            "institution": "Prism Matric Higher Secondary School",
+            "degree": "Secondary School Leaving Certificate (SSLC), Science & Mathematics",
+            "period": "Jun 2018 – Mar 2019",
+            "grade": "A Grade · 72% · Distinction",
+            "summary": "Built a strong foundation in Science and Mathematics alongside student council, athletics, and co-curricular leadership.",
+            "activities": [
+              "Student Council Member",
+              "House Vice-Captain",
+              "Science Club",
+              "Computer Club",
+              "Literary Association",
+              "Cultural Team",
+              "Quiz Club",
+              "Sports Team (Athletics & Skating)",
+              "Environmental Club",
+              "Event Organizing Committee",
+              "Annual Day Volunteer",
+              "Inter-school Competition Participant",
+              "Art & Craft Club",
+              "School Assembly Speaker",
+              "Social Service Club",
+              "Discipline Committee",
+              "School Magazine Contributor"
+            ],
+            "skills": ["Event Management", "Student Leadership", "Public Speaking"]
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "enabled": true,
       "type": "aboutStats",
       "data": {
         "bgHeader": "Impact",

@@ -11,7 +11,6 @@ import ScrollToTop from "../components/common/ScrollToTop";
 import ArrowCursor from "../components/common/ArrowCursor";
 import BackgroundMusic from "../components/common/BackgroundMusic";
 import IntroLoader from "../components/common/IntroLoader";
-import PageLoader from "../components/common/PageLoader";
 import EnquiryModal from "../components/common/EnquiryModal";
 import { EnquiryProvider } from "../context/EnquiryProvider";
 import { useEnquiry } from "../context/enquiryContext";
@@ -68,21 +67,20 @@ const MainLayoutShell = ({ children }) => {
     () => pathname !== "/"
   );
   const [musicStarted, setMusicStarted] = useState(false);
-  const [activePath, setActivePath] = useState(pathname);
   const [showFloatingMenu, setShowFloatingMenu] = useState(false);
 
   const showIntroLoader = !introDismissed && pathname === "/";
-  const loadingPage = introDismissed && pathname !== activePath;
 
   useEffect(() => {
-    setBannerReady(!showIntroLoader && !loadingPage);
-  }, [showIntroLoader, loadingPage, setBannerReady]);
+    setBannerReady(!showIntroLoader);
+  }, [showIntroLoader, setBannerReady]);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [pathname]);
 
   useEffect(() => {
+    if (!document.querySelector(".wow")) return;
     import("wowjs").then((WOWModule) => {
       const WOWClass =
         WOWModule?.WOW ||
@@ -105,23 +103,12 @@ const MainLayoutShell = ({ children }) => {
   }, [pathname]);
 
   useEffect(() => {
-    if (!introDismissed || pathname === activePath) return undefined;
-
-    const timer = setTimeout(() => {
-      setActivePath(pathname);
-    }, 550);
-
-    return () => clearTimeout(timer);
-  }, [pathname, introDismissed, activePath]);
-
-  useEffect(() => {
     const handleScroll = () => setShowFloatingMenu(window.scrollY > 100);
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const handleEnter = () => {
-    setActivePath(pathname);
     setIntroDismissed(true);
     setMusicStarted(true);
   };
@@ -136,20 +123,14 @@ const MainLayoutShell = ({ children }) => {
         </div>
       )}
 
-      {loadingPage && (
-        <div className="loader-overlay">
-          <PageLoader />
-        </div>
-      )}
-
       <Header />
       <ArrowCursor />
 
       <main
         className="main-content"
         style={{
-          opacity: showIntroLoader || loadingPage ? 0.4 : 1,
-          transition: "opacity 0.3s ease-in-out",
+          opacity: showIntroLoader ? 0.4 : 1,
+          transition: "opacity 0.25s ease-in-out",
         }}
       >
         {children}
@@ -159,7 +140,7 @@ const MainLayoutShell = ({ children }) => {
       <FloatingMenu visible={showFloatingMenu} />
       <ScrollToTop />
       <PageEndEnquiryWatcher
-        enabled={introDismissed && !loadingPage && pathname === "/"}
+        enabled={introDismissed && pathname === "/"}
       />
       <EnquiryModal />
       <ToastContainer

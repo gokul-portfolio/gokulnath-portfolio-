@@ -7,14 +7,23 @@ import { HiArrowUpRight } from "react-icons/hi2";
 import ProjectCards from "../common/ProjectCards";
 import homeContent from "../../content/home.json";
 import projectsContent from "../../content/projects.json";
+import useClickSound from "../../hooks/useClickSound";
 import { resolveImage } from "../../utils/assetResolver";
 import { sortByOrder } from "../../utils/contentHelpers";
 
 const DEFAULT_PROJECTS_DATA =
   homeContent.sections.find((section) => section.type === "projectsPreview")?.data || {};
 
+const HOME_FILTER_TABS = [
+  { key: "all", label: "All Featured" },
+  { key: "software", label: "Software & ERP" },
+  { key: "web", label: "Websites" },
+];
+
 const Project = ({ data = DEFAULT_PROJECTS_DATA }) => {
   const sectionRef = useRef(null);
+  const playClickSound = useClickSound();
+  const [activeFilter, setActiveFilter] = useState("all");
   const [inView, setInView] = useState(
     () =>
       typeof window !== "undefined" &&
@@ -25,7 +34,17 @@ const Project = ({ data = DEFAULT_PROJECTS_DATA }) => {
   const stepCount = data.stepCount || 2;
   const headingLines = data.headingLines || [];
 
-  const projectItems = useMemo(() => sortByOrder(projectsContent.items), []);
+  const projectItems = useMemo(() => {
+    const sorted = sortByOrder(projectsContent.items);
+    const featured = data.featuredSlugs;
+    if (!Array.isArray(featured) || featured.length === 0) return sorted;
+
+    const bySlug = new Map(sorted.map((item) => [item.slug, item]));
+    const pinned = featured.map((slug) => bySlug.get(slug)).filter(Boolean);
+    const pinnedSet = new Set(pinned.map((item) => item.slug));
+    const rest = sorted.filter((item) => !pinnedSet.has(item.slug));
+    return [...pinned, ...rest];
+  }, [data.featuredSlugs]);
   const [visibleCount, setVisibleCount] = useState(initialCount);
 
   useEffect(() => {
@@ -81,13 +100,28 @@ const Project = ({ data = DEFAULT_PROJECTS_DATA }) => {
     };
   }, []);
 
+  const filteredItems = useMemo(() => {
+    if (activeFilter === "all") return projectItems;
+    return projectItems.filter((item) => item.category === activeFilter);
+  }, [activeFilter, projectItems]);
+
+  const handleFilterChange = (nextFilter) => {
+    playClickSound();
+    setActiveFilter(nextFilter);
+    setVisibleCount(initialCount);
+  };
+
   const loadMore = () => {
-    setVisibleCount((prev) => Math.min(prev + stepCount, projectItems.length));
+    playClickSound();
+    setVisibleCount((prev) => Math.min(prev + stepCount, filteredItems.length));
   };
 
   const loadLess = () => {
+    playClickSound();
     setVisibleCount((prev) => Math.max(prev - stepCount, initialCount));
   };
+
+  const displayedCount = Math.min(visibleCount, filteredItems.length);
 
   return (
     <section
@@ -111,12 +145,27 @@ const Project = ({ data = DEFAULT_PROJECTS_DATA }) => {
               </React.Fragment>
             ))}
           </h2>
+
+          <div className="project-home-filters" role="tablist" aria-label="Filter featured projects">
+            {HOME_FILTER_TABS.map((tab) => (
+              <button
+                key={tab.key}
+                type="button"
+                role="tab"
+                aria-selected={activeFilter === tab.key}
+                className={`project-filter-pill ${activeFilter === tab.key ? "is-active" : ""}`}
+                onClick={() => handleFilterChange(tab.key)}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
         </div>
 
         {/* PROJECT LIST */}
         <div className="project-card-wrap">
           <Row className="g-4 align-items-stretch">
-            {projectItems.slice(0, visibleCount).map((item, index) => (
+            {filteredItems.slice(0, visibleCount).map((item, index) => (
               <ProjectCards
                 key={item.id}
                 index={index}
@@ -133,8 +182,8 @@ const Project = ({ data = DEFAULT_PROJECTS_DATA }) => {
           {/* PAGINATION & ACTION BAR */}
           <div className="project-pagination">
             <p className="project-count-label mb-0">
-              Showing <strong>{visibleCount}</strong> of{" "}
-              <strong>{projectItems.length}</strong> Projects
+              Showing <strong>{displayedCount}</strong> of{" "}
+              <strong>{filteredItems.length}</strong> Projects
             </p>
 
             <div className="project-pagination-actions">
@@ -151,7 +200,7 @@ const Project = ({ data = DEFAULT_PROJECTS_DATA }) => {
                 type="button"
                 className="project-page-btn"
                 onClick={loadMore}
-                disabled={visibleCount >= projectItems.length}
+                disabled={visibleCount >= filteredItems.length}
               >
                 {data.moreLabel || "+ More"}
               </button>
