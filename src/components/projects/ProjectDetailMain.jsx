@@ -33,6 +33,7 @@ import {
   SiReacthookform,
   SiRedux,
   SiGooglegemini,
+  SiNetlify,
 } from "react-icons/si";
 import { BsCaretRightFill } from "react-icons/bs";
 import { HiArrowRight } from "react-icons/hi";
@@ -73,6 +74,7 @@ const techIcons = {
   Docker: <FaDocker />,
   Recharts: <FaChartLine />,
   PDFKit: <FaRegStickyNote />,
+  Netlify: <SiNetlify />,
   MongoDB: <FaDatabase />,
   MySQL: <FaDatabase />,
   Figma: <FaFigma />,

@@ -35,6 +35,11 @@ const ProjectShowCase = () => {
         (item) => item.category === currentTabConfig.category
       ).length;
     }
+    if (currentTabConfig.category === "freelance") {
+      return orderedProjects.filter(
+        (item) => item.category === "freelance" || item.isFreelance === true
+      ).length;
+    }
     return orderedProjects.filter(
       (item) => item.category === currentTabConfig.category
     ).length;

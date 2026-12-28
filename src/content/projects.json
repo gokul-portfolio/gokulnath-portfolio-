@@ -15,7 +15,7 @@
         "order": 1,
         "enabled": true,
         "key": "page1",
-        "label": "Website UI",
+        "label": "Website Development",
         "category": "web",
         "type": "project"
       },
@@ -30,13 +30,21 @@
       {
         "order": 3,
         "enabled": true,
+        "key": "page5",
+        "label": "Freelance",
+        "category": "freelance",
+        "type": "project"
+      },
+      {
+        "order": 4,
+        "enabled": true,
         "key": "page2",
         "label": "UI / UX Design",
         "category": "uiux",
         "type": "project"
       },
       {
-        "order": 4,
+        "order": 5,
         "enabled": true,
         "key": "page3",
         "label": "Posters & Branding",
@@ -65,6 +73,7 @@
       "enabled": true,
       "id": 1,
       "slug": "rubymuse",
+      "isFreelance": true,
       "title": "RubyMuse Fashion Store",
       "projectCategory": "E-Commerce Website",
       "category": "web",
@@ -2397,6 +2406,342 @@
       "notePrefix": "This is an",
       "noteCompany": "AI-Powered Full-Stack SaaS Product",
       "noteSuffix": ", engineered end-to-end with Google Gemini API, Tesseract OCR, PostgreSQL/Prisma, multi-tenant RBAC, and automated GST reporting.",
+      "repository": null
+    },
+    {
+      "order": 5,
+      "enabled": true,
+      "id": 112,
+      "slug": "benita-samson",
+      "isFreelance": true,
+      "title": "Benita Samson - Founder & CEO Brand Website",
+      "projectCategory": "Static Next.js Website",
+      "category": "web",
+      "tag": "Freelance · Next.js",
+      "role": "Freelance Frontend Engineer, Interactive Motion Design, Static Next.js & SEO",
+      "objective": "Design and build a high-impact, static-exported Next.js personal brand website for Benita Samson (Founder & CEO of Connecting Dots Worldwide, Career HQ, and Career With Beni) featuring an interactive intro experience, 3D deck, founder story, and ventures showcase.",
+      "description": "A static Next.js personal brand website built as a freelance project for Founder & CEO Benita Samson, featuring a 3D interactive deck, founder story, and ventures showcase.",
+      "longDescription": "Benita Samson's official website is a custom-engineered static Next.js brand experience built as an independent freelance project. Designed around a bold dark-crimson and obsidian editorial aesthetic, it opens with an interactive ▶ PLAY intro curtain, transitions into a 3D avatar hero highlighting Connecting Dots Worldwide and 50,000+ Career With Beni followers, and guides visitors through a 3D Interactive Productions Deck (The Birth of Career HQ), an editorial Founder Introduction, and a horizontal Ventures Showcase—all statically generated for instant loading and deployed on Netlify CDN.",
+      "mainimg": "projects/benita-samson/main-layout.png",
+      "thumbnail": "projects/benita-samson/img-2.jpg",
+      "tech": [
+        "Next.js",
+        "React.js",
+        "JavaScript",
+        "CSS3",
+        "GSAP",
+        "Technical SEO",
+        "Netlify",
+        "Google Analytics"
+      ],
+      "features": [
+        "Interactive ▶ PLAY Intro Curtain setting an immersive editorial tone on arrival",
+        "3D Avatar Hero Section with floating milestone cards (Connecting Dots · Australia 2025, 50,000+ Followers)",
+        "Featured Productions 3D Interactive Deck showcasing 'The Birth of Career HQ' and 6 core areas",
+        "Founder Introduction with editorial quote, NAB & CBA banking-to-entrepreneurship story, and Ecosystem Pillars",
+        "Horizontal Ventures Showcase highlighting Connecting Dots Worldwide, Career HQ, Industry Connect, A T O M, and DNA",
+        "Static Site Generation (SSG) in Next.js with semantic HTML5, OpenGraph SEO metadata, and Netlify CDN hosting"
+      ],
+      "solution": "Engineered a static-exported Next.js (SSG) application with custom CSS3 grid/motion choreography and GSAP scroll animations. Optimized imagery and font delivery for fast first paint, structured semantic landmarks and OpenGraph metadata for personal-brand SEO, and deployed on Netlify global CDN.",
+      "targetAudience": "Global education partners, institutional collaborators, Career With Beni community, and venture stakeholders",
+      "deliverables": [
+        "Custom Editorial UI/UX & Interactive Motion",
+        "Static Next.js (SSG) Frontend Development",
+        "3D Interactive Deck & Horizontal Ventures Showcase",
+        "On-Page Technical SEO & OpenGraph Metadata",
+        "Netlify Production Deployment"
+      ],
+      "challenges": [
+        "Balancing rich 3D visual storytelling and interactive sections with fast static page-load performance",
+        "Creating smooth horizontal venture browsing and 3D deck transitions across desktop and mobile viewports",
+        "Structuring multi-venture brand storytelling (Connecting Dots, Career HQ, The Blind Spot) into one cohesive flow"
+      ],
+      "deployment": "Netlify Static CDN",
+      "client": "Benita Samson (Freelance Client Project)",
+      "duration": "3 Weeks",
+      "status": "Live",
+      "liveUrl": "https://benitasamson.com/",
+      "industry": "Personal Brand, Education & Entrepreneurship",
+      "tools": [
+        "VS Code",
+        "Figma"
+      ],
+      "analytics": [
+        "Google Analytics",
+        "Technical SEO"
+      ],
+      "seoKeywords": [
+        "Benita Samson website",
+        "Next.js static portfolio website",
+        "Connecting Dots Worldwide",
+        "founder personal brand web design"
+      ],
+      "timeline": [
+        "Editorial Direction, Wireframing & 3D Assets - Week 1",
+        "Next.js Static Architecture, Hero & 3D Deck - Week 2",
+        "Ventures Showcase, SEO Tuning & Netlify Launch - Week 3"
+      ],
+      "screenshots": [
+        "projects/benita-samson/img-1.jpg",
+        "projects/benita-samson/img-2.jpg",
+        "projects/benita-samson/img-3.jpg",
+        "projects/benita-samson/img-4.jpg",
+        "projects/benita-samson/img-5.jpg"
+      ],
+      "notePrefix": "This is a",
+      "noteCompany": "Freelance Client Project",
+      "noteSuffix": ", designed and developed independently using Next.js static site generation, custom CSS/GSAP motion choreography, technical SEO, and Netlify CDN deployment.",
+      "repository": null
+    },
+    {
+      "order": 6,
+      "enabled": true,
+      "id": 113,
+      "slug": "punarjani-constructions",
+      "isFreelance": true,
+      "title": "Punarjani Constructions - Static Next.js Website",
+      "projectCategory": "Freelance · Next.js SEO Website",
+      "category": "web",
+      "tag": "Freelance · Next.js",
+      "role": "Freelance Next.js Developer, Editorial UI/UX Design, Technical SEO & Core Web Vitals",
+      "objective": "Design and engineer a luxury, SEO-first static Next.js website for Punarjani Constructions (Wayanad, Kerala) to showcase residential construction, architectural planning, interiors, and land services while converting local leads via WhatsApp and direct email enquiry.",
+      "description": "A luxury dark-gold static Next.js website engineered as a freelance project for Punarjani Constructions with SEO-first SSR/SSG metadata, service showcases, and enquiry integration.",
+      "longDescription": "Punarjani Constructions is an SEO-driven static Next.js business website built independently as a freelance client project. Featuring a dark obsidian-and-gold architectural theme, it opens with a full-bleed hero slider ('Engineering Spaces Built for Growth' & 'Innovative Interiors & Visualization'), highlights 6 core construction services with instant Call-for-Enquiry CTAs, presents an asymmetric project gallery, client testimonials, and a glassmorphic Enquiry form backed by floating WhatsApp, Call, and AI Assistant triggers.",
+      "mainimg": "projects/punarjani-constructions/main-layout.jpg",
+      "thumbnail": "projects/punarjani-constructions/img-1.jpg",
+      "tech": [
+        "Next.js",
+        "React.js",
+        "JavaScript",
+        "CSS3",
+        "GSAP",
+        "Technical SEO",
+        "Google Analytics",
+        "Google Search Console"
+      ],
+      "features": [
+        "Static Site Generation (SSG) in Next.js with semantic HTML5 and localized Wayanad/Kerala SEO metadata",
+        "Luxury dark-gold editorial hero slider with slide indicators and bold architectural typography",
+        "6-Service Construction Showcase (Complete Home Construction, Land Sale & Purchase, Architectural Plan, Building Material, Electrical & Plumbing, Swimming Pool)",
+        "Asymmetric Masonry Project Gallery with optimized WebP/JPG imagery and fast LCP performance",
+        "Client Testimonials carousel and glassmorphic Enquiry form with instant WhatsApp & Call floating triggers",
+        "Clean mobile-first responsiveness and Google Analytics + Search Console integration"
+      ],
+      "solution": "Engineered a static-exported Next.js application using semantic HTML5 landmarks, localized OpenGraph & meta tags for construction/interior keywords in Wayanad, Kerala, and compressed architectural photography. Integrated GSAP reveal transitions and direct WhatsApp/Email enquiry workflows for maximum lead conversion.",
+      "targetAudience": "Homeowners, property investors, and commercial clients across Wayanad and Kerala seeking turnkey construction and interior solutions",
+      "deliverables": [
+        "Luxury Dark-Gold Architectural UI/UX Design",
+        "Static Next.js (SSG) Frontend Development",
+        "Local Technical SEO & Schema-Ready Metadata",
+        "Enquiry Form, WhatsApp & Call Lead Integration",
+        "Core Web Vitals & Image Speed Optimization"
+      ],
+      "challenges": [
+        "Showcasing high-resolution architectural and interior photography without slowing mobile First Contentful Paint",
+        "Balancing a luxury dark-gold editorial aesthetic with clear, friction-free enquiry CTAs",
+        "Structuring multi-service construction offerings cleanly for local search engine indexing"
+      ],
+      "deployment": "Static Next.js CDN Hosting",
+      "client": "Punarjani Constructions (Freelance Client Project)",
+      "duration": "3 Weeks",
+      "status": "Completed",
+      "liveUrl": null,
+      "industry": "Construction, Architecture & Interior Design",
+      "tools": [
+        "VS Code",
+        "Figma"
+      ],
+      "analytics": [
+        "Google Analytics",
+        "Google Search Console"
+      ],
+      "seoKeywords": [
+        "Punarjani Constructions Wayanad",
+        "Next.js static construction website",
+        "builders and interiors Kerala",
+        "SEO optimized architecture website"
+      ],
+      "timeline": [
+        "Brand Direction, Wireframing & Dark-Gold UI - Week 1",
+        "Next.js Static Build, Services & Gallery - Week 2",
+        "Local Technical SEO, Enquiry Flow & Launch - Week 3"
+      ],
+      "screenshots": [
+        "projects/punarjani-constructions/img-1.jpg",
+        "projects/punarjani-constructions/img-2.jpg",
+        "projects/punarjani-constructions/img-3.jpg",
+        "projects/punarjani-constructions/main-layout.jpg"
+      ],
+      "notePrefix": "This is a",
+      "noteCompany": "Freelance Client Project",
+      "noteSuffix": ", designed and developed independently using Next.js static site generation, technical SEO, and responsive architectural UI.",
+      "repository": null
+    },
+    {
+      "order": 7,
+      "enabled": true,
+      "id": 114,
+      "slug": "glamroyal",
+      "isFreelance": true,
+      "title": "Glamroyal Events - Event Management & Wedding Planner Website",
+      "projectCategory": "Freelance · Event Management & SEO Website",
+      "category": "web",
+      "tag": "Freelance · Live Site",
+      "role": "Freelance Web Developer, Editorial UI/UX Design, Local SEO & Lead Capture Integration",
+      "objective": "Design and build a refined, conversion-focused website for Glamroyal Events & Entertainments (glamroyal.in) showcasing luxury wedding planning, corporate events, catering, and regional service coverage across Tamil Nadu & Bengaluru.",
+      "description": "A luxury royal-navy and gold freelance website for Glamroyal Events & Entertainments featuring an interactive celebration quote planner, filterable event gallery, and regional Tamil Nadu SEO landing architecture.",
+      "longDescription": "Glamroyal Events & Entertainments (glamroyal.in) is a live freelance client website built for a premier wedding and corporate event management company operating across Chennai, Coimbatore, Dharmapuri, Hosur, Salem, Krishnagiri, and Bengaluru. Designed with a refined ivory, royal navy, and gold editorial palette, the platform features a floating pill navigation bar, an interactive 'Plan Your Next Royal Celebration' quote estimator, signature service showcases, a 6-step planning workflow, filterable event galleries, client testimonials, FAQ accordions, and instant WhatsApp & Call conversion triggers.",
+      "mainimg": "projects/glamroyal/main-layout.webp",
+      "thumbnail": "projects/glamroyal/img-1.webp",
+      "tech": [
+        "Next.js",
+        "React.js",
+        "JavaScript",
+        "CSS3",
+        "Technical SEO",
+        "Google Analytics",
+        "Google Search Console"
+      ],
+      "features": [
+        "Luxury Ivory, Royal Navy & Gold editorial UI with floating pill header and sticky Call/WhatsApp action buttons",
+        "Interactive 'Plan Your Next Royal Celebration' quote estimator supporting event type, guest count, venue, and date selection",
+        "Signature Service Showcase covering Wedding Planning, Birthday Parties, Corporate Events, Catering, and Photography/Videography",
+        "Filterable Event Gallery ('Moments We've Created') with Weddings, Corporate, Decor, Entertainment, and Catering tabs",
+        "Multi-city Service Area pages & local SEO architecture targeting Chennai, Coimbatore, Dharmapuri, Hosur, Salem, Krishnagiri, and Bengaluru",
+        "6-step Event Planning Process timeline, interactive FAQ accordion, and client testimonials carousel"
+      ],
+      "solution": "Structured a fast, mobile-first web architecture with city-specific service area sections and semantic HTML5 metadata to capture regional search traffic for wedding and corporate event planning. Paired editorial serif typography with interactive quote forms and filterable galleries to turn visitors into qualified enquiries.",
+      "targetAudience": "Couples planning luxury weddings, families hosting milestone celebrations, and corporate teams organizing conferences and launches across Tamil Nadu and Bengaluru",
+      "deliverables": [
+        "Luxury Editorial UI/UX Design & Brand Styling",
+        "Responsive Frontend & Interactive Gallery Implementation",
+        "Interactive Event Quote & Enquiry Form Workflow",
+        "Multi-City Local Technical SEO & Metadata Setup",
+        "Live Production Deployment (glamroyal.in)"
+      ],
+      "challenges": [
+        "Organizing diverse event categories (weddings, corporate, DJ/entertainment, catering) without overwhelming first-time visitors",
+        "Ensuring media-rich event galleries load smoothly on mobile devices across regional networks",
+        "Designing city-targeted service area sections for strong local search visibility across 7+ cities"
+      ],
+      "deployment": "Live Production Hosting (glamroyal.in)",
+      "client": "Glamroyal Events & Entertainments (Freelance Client Project)",
+      "duration": "3 Weeks",
+      "status": "Completed & Live",
+      "liveUrl": "https://www.glamroyal.in/",
+      "industry": "Event Management, Wedding Planning & Entertainment",
+      "tools": [
+        "VS Code",
+        "Figma"
+      ],
+      "analytics": [
+        "Google Analytics",
+        "Google Search Console"
+      ],
+      "seoKeywords": [
+        "Glamroyal Events",
+        "wedding planner Chennai Coimbatore Dharmapuri",
+        "corporate event management Tamil Nadu",
+        "freelance event management website"
+      ],
+      "timeline": [
+        "Brand Palette, Wireframing & Service Architecture - Week 1",
+        "Responsive UI, Quote Planner & Filterable Gallery - Week 2",
+        "Multi-City Local SEO, QA & Live Launch - Week 3"
+      ],
+      "screenshots": [
+        "projects/glamroyal/img-1.webp",
+        "projects/glamroyal/img-2.webp",
+        "projects/glamroyal/main-layout.webp"
+      ],
+      "notePrefix": "This is a",
+      "noteCompany": "Freelance Client Project",
+      "noteSuffix": ", designed and developed independently with responsive editorial UI, interactive event quote workflows, and multi-city local SEO.",
+      "repository": null
+    },
+    {
+      "order": 8,
+      "enabled": true,
+      "id": 115,
+      "slug": "sonila-aesthetic-dental",
+      "isFreelance": true,
+      "title": "Sonila Aesthetic & Dental Care - Dynamic Next.js Clinic Platform",
+      "projectCategory": "Freelance · Dynamic Next.js & SEO Clinic Website",
+      "category": "web",
+      "tag": "Freelance · Next.js",
+      "role": "Freelance Next.js Developer, Healthcare UI/UX Design, Dynamic CMS Architecture & Local Chennai SEO",
+      "objective": "Design and develop a dynamic, SEO-friendly Next.js web application for Sonila Aesthetic & Dental Care in Chennai—showcasing dermatology, aesthetic skincare, and dental treatments with interactive appointment booking, before/after comparisons, treatment plans, and a skincare shop.",
+      "description": "A warm luxury beige-and-espresso Next.js freelance platform for Sonila Aesthetic & Dental Care (Chennai), featuring dynamic treatment & blog updates, before/after sliders, interactive pricing plans, and local medical SEO.",
+      "longDescription": "Sonila Aesthetic & Dental Care ('Elevating Beauty, Perfecting Smiles') is a dynamic Next.js healthcare and aesthetic clinic web platform built independently as a freelance project for a Chennai-based clinic. Engineered with SSR/ISR metadata and dynamic content rendering, the site features an editorial hero section, interactive vertical treatment accordions (Cosmetic Dermatology, Dermatologic Surgery, Laser Resurfacing, Anti-Aging & Dental Care), a Before/After results comparison slider, a filterable beauty treatments shop with cart state, Monthly/Yearly treatment plan configurators, specialist doctor profiles, health blogs, and a Chennai clinic map with instant appointment booking.",
+      "mainimg": "projects/sonila-aesthetic-dental/main-layout.jpg",
+      "thumbnail": "projects/sonila-aesthetic-dental/img-1.jpg",
+      "tech": [
+        "Next.js",
+        "React.js",
+        "JavaScript",
+        "CSS3",
+        "Technical SEO",
+        "Google Analytics",
+        "Google Search Console"
+      ],
+      "features": [
+        "Dynamic Next.js App Router architecture enabling effortless updates to treatments, specialists, pricing plans, and health blogs",
+        "Interactive Vertical Dermatology & Dental Treatment Accordion with instant 'Book An Appointment' triggers",
+        "Before & After Treatment Comparison Slider showcasing real aesthetic & skincare transformations",
+        "Interactive Monthly/Yearly Treatment Plan Configurator and Featured Beauty Treatments Shop with Cart integration",
+        "Local Chennai Healthcare SEO with semantic schema-ready metadata, treatment keywords, and Google Analytics + Search Console",
+        "Specialists Directory, FAQ Accordion, Patient Testimonials, and Interactive Chennai Clinic Map with Appointment Booking"
+      ],
+      "solution": "Built a dynamic Next.js frontend with modular data-driven sections so clinic staff can update treatments, skincare products, doctor profiles, and health blog articles without code rewrites. Implemented Next.js SSR metadata, structured headings, and Chennai-focused aesthetic/dental SEO keywords alongside fast-loading responsive imagery.",
+      "targetAudience": "Patients and skincare/dental clients in Chennai seeking cosmetic dermatology, laser treatments, anti-aging care, and aesthetic dentistry",
+      "deliverables": [
+        "Luxury Healthcare & Aesthetic UI/UX Design",
+        "Dynamic Next.js Frontend & Interactive Components",
+        "Treatment Plan Configurator, Shop Cart & Appointment Flow",
+        "Chennai Local Medical SEO & Metadata Optimization",
+        "Mobile-First Performance & Cross-Browser QA"
+      ],
+      "challenges": [
+        "Combining clinical dermatology credibility with a warm, approachable luxury aesthetic",
+        "Designing interactive before/after sliders, treatment accordions, and pricing switches that remain smooth on mobile",
+        "Structuring dynamic treatment and blog pages for strong Chennai local search engine visibility"
+      ],
+      "deployment": "Next.js Production Deployment",
+      "client": "Sonila Aesthetic & Dental Care, Chennai (Freelance Client Project)",
+      "duration": "4 Weeks",
+      "status": "Completed",
+      "liveUrl": null,
+      "industry": "Healthcare, Aesthetic Dermatology & Dental Care",
+      "tools": [
+        "VS Code",
+        "Figma"
+      ],
+      "analytics": [
+        "Google Analytics",
+        "Google Search Console"
+      ],
+      "seoKeywords": [
+        "Sonila Aesthetic and Dental Care Chennai",
+        "best skin and dental clinic Chennai",
+        "Next.js dynamic clinic website",
+        "cosmetic dermatology and laser treatment Chennai"
+      ],
+      "timeline": [
+        "Brand Direction, Clinic Wireframing & Warm Editorial UI - Week 1",
+        "Dynamic Next.js Pages, Treatment Accordions & Shop Cart - Week 2",
+        "Before/After Slider, Plan Configurator & Blog System - Week 3",
+        "Chennai Local SEO, Performance Tuning & Launch - Week 4"
+      ],
+      "screenshots": [
+        "projects/sonila-aesthetic-dental/img-1.jpg",
+        "projects/sonila-aesthetic-dental/img-2.jpg",
+        "projects/sonila-aesthetic-dental/img-3.jpg",
+        "projects/sonila-aesthetic-dental/img-4.jpg",
+        "projects/sonila-aesthetic-dental/main-layout.jpg"
+      ],
+      "notePrefix": "This is a",
+      "noteCompany": "Freelance Client Project",
+      "noteSuffix": ", designed and developed independently in Next.js with dynamic content updates, interactive booking & treatment workflows, and Chennai local SEO.",
       "repository": null
     }
   ]

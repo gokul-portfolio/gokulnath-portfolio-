@@ -12,7 +12,11 @@ const ProjectCards = ({ category, page = 1, limit = 6 }) => {
   const orderedProjects = useMemo(() => sortByOrder(projectsContent.items), []);
 
   const filteredProjects = category
-    ? orderedProjects.filter((project) => project.category === category)
+    ? orderedProjects.filter((project) =>
+        category === "freelance"
+          ? project.category === "freelance" || project.isFreelance === true
+          : project.category === category
+      )
     : orderedProjects;
 
   const startIndex = (page - 1) * limit;
